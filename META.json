@@ -46,7 +46,7 @@
             "Encode" : "0",
             "Scalar::Util" : "0",
             "parent" : "0",
-            "perl" : "5.008005"
+            "perl" : "5.024"
          }
       },
       "test" : {
